@@ -1,0 +1,18 @@
+{
+  "name": "pyhanko",
+  "version": "1.0.0",
+  "title": "مكتبة pyhanko للغة APL",
+  "description": "التوقيع الرقمي لـ PDF. كلمات عربية للغة APL تلف حزمة pyhanko.",
+  "entry": "pyhanko_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyhanko"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyhanko"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyhanko"
+}
