@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pyhanko للغة APL
 
 التوقيع الرقمي لـ PDF. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyhanko`.
